@@ -17,10 +17,10 @@ function Projects() {
       <Particle />
       <Container>
         <h1 className="project-heading">
-          Mis <strong className="purple">Trabajos</strong> Recientes
+          Algunos de Mis <strong className="purple">Proyectos</strong>
         </h1>
         <p style={{ color: "white" }}>
-          Aquí hay algunos proyectos en los que he trabajado últimamente.
+          Una selección de proyectos en los que he trabajado.
         </p>
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
           <Col md={4} className="project-card">
