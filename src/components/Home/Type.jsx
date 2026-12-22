@@ -36,17 +36,17 @@ function Type() {
 
   // Define los textos para ambos idiomas
   const spanishStrings = [
-    "Desarrollador Web",
-    "Desarrollador de Videojuegos",
+    "Ingeniero Full Stack",
+    "Desarrollador de IA y Machine Learning",
     "Desarrollador de Aplicaciones Móviles",
-    "Desarrollador de Software de Escritorio",
+    "Infraestructura en Google Cloud",
   ];
 
   const englishStrings = [
-    "Web Developer",
-    "Game Developer",
+    "Full Stack Engineer",
+    "AI & Machine Learning Developer",
     "Mobile App Developer",
-    "Desktop Software Developer",
+    "Google Cloud Infrastructure",
   ];
 
   // Elige el conjunto de textos basado en el estado actual

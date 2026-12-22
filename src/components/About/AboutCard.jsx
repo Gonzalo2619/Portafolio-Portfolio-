@@ -11,7 +11,15 @@ function AboutCard() {
             ¡Hola a todos! Soy <span className="purple">Gonzalo Bultron </span>
             de <span className="purple"> Panamá.</span>
             <br />
-            Soy un desarrollador apasionado, enfocado en el desarrollo web y de aplicaciones móviles.
+            Soy <span className="purple">Ingeniero en Sistemas Informáticos</span>{" "}
+            por la Universidad Latina de Panamá y trabajo como desarrollador
+            Full Stack, con enfoque en inteligencia artificial y nube.
+            <br />
+            <br />
+            En 2026 recibí el reconocimiento{" "}
+            <span className="purple">Rookie of the Year</span> en Edupan, y
+            actualmente sigo la ruta de Machine Learning Engineer de Google
+            Skills (programa GEAR).
             <br />
             <br />
             Además de programar, ¡hay otras actividades que me encantan!

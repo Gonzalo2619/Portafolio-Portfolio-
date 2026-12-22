@@ -24,33 +24,34 @@ function Home2() {
               en 2D.
               <br />
               <br />
-              He adquirido experiencia en una variedad de lenguajes, incluyendo
+              Hoy soy{" "}
+              <i>
+                <b className="purple">Ingeniero Full Stack</b>
+              </i>{" "}
+              y desarrollo software para instituciones y empresas en Panamá:
+              plataformas web, aplicaciones móviles e{" "}
+              <i>
+                <b className="purple">inteligencia artificial</b>
+              </i>
+              , con experiencia en fine-tuning de modelos y procesamiento de
+              datos.
+              <br />
+              <br />
+              Trabajo con{" "}
               <i>
                 <b className="purple">
-                  {" "}
-                  PHP, JavaScript, Python, C#, C, C++, Java y Kotlin.{" "}
+                  React, Next.js, Python, Java, C# y .NET
                 </b>
               </i>
+              , y preparo la infraestructura en{" "}
+              <b className="purple">Google Cloud</b> donde corren las
+              soluciones.
               <br />
               <br />
-              A nivel profesional, mis áreas de interés se centran en el
-              <i>
-                <b className="purple"> desarrollo de páginas web </b>
-              </i>{" "}
-              y{" "}
-              <i>
-                <b className="purple">aplicaciones móviles (Apps)</b>
-              </i>
-              .
               También disfruto mucho creando{" "}
-              <b className="purple">videojuegos</b>, aunque lo considero
-              principalmente un pasatiempo. 
-              <br />
-              <br />
-              Entre las herramientas que uso están{" "}
-              <b className="purple">React, React Native, Expo, Vite, Node.js,
-                Laravel, Visual Studio Code, Android Studio, Unity</b> y{" "}
-              <b className="purple">Aseprite</b>.
+              <b className="purple">videojuegos</b> en Unity, con gráficos
+              propios hechos en Aseprite, aunque lo considero principalmente un
+              pasatiempo.
             </p>
           </Col>
           <Col md={4} className="myAvtar">

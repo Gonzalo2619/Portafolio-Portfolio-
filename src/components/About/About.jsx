@@ -6,6 +6,7 @@ import Techstack from "./Techstack";
 import Aboutcard from "./AboutCard";
 import laptopImg from "../../Assets/about.png";
 import Toolstack from "./Toolstack";
+import Experience from "./Experience";
 
 function About() {
   return (
@@ -34,6 +35,11 @@ function About() {
             <img src={laptopImg} alt="about" className="img-fluid" />
           </Col>
         </Row>
+        <h1 className="project-heading">
+          Experiencia <strong className="purple">Laboral</strong>
+        </h1>
+        <Experience />
+
         <h1 className="project-heading">
           Habilidades <strong className="purple">Profesionales </strong>
         </h1>
